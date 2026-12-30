@@ -1,8 +1,10 @@
-# QYNTARA AI (v4.0)
+# QYNTARA AI · Early development archive
 
-**Universal AI-Driven 3D Asset Automation System**
+> **Historical project.** This public repository preserves an earlier exploration of AI-assisted 3D asset automation. Development here is inactive. The setup notes below describe the historical v4 series and have not been retested against current dependencies.
+>
+> For the current Maya tool, see the [Qyntara Nexus walkthrough](https://www.arockiadass.in/work/case-13-qyntara-nexus-compliance-gatekeeper) and [technical whitepaper](https://doi.org/10.5281/zenodo.25113771). Qyntara Nexus uses separate version numbering. Its source is private.
 
-QYNTARA AI is a production-grade automation platform designed to transform raw inputs (prompts, images, rough 3D scans) into fully optimized, game-ready assets for Unreal Engine, Unity, and Omniverse. It bridges the gap between Generative AI and professional TD pipelines inside Autodesk Maya.
+This project explored a workflow from prompts, reference images and scans to 3D assets for real-time engines, with a Python backend, web dashboard and Autodesk Maya integration.
 
 ---
 
